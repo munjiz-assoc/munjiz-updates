@@ -25,7 +25,12 @@
       "name": "Munjiz-Setup-1.0.2.exe",
       "sha256": "d53bcae574292ea7cd559d4df7c8bef0f7dbf2fc60ad766faeed16dba553628f",
       "size": 134167866
+    },
+    "portable": {
+      "name": "Munjiz-Portable-1.0.2.exe",
+      "sha256": "958e55dcaf5194bf76b4612935a2ebb05ce351fbcc6d55f185d19c56ddbcf83f",
+      "size": 133941239
     }
   },
-  "signature": "0Z6bxRbnTzHULpbi61JS3SXLVk8Xg3xWVcBytYV9BNV/Zl+IDw5suuAb/AcB98wkPKDNQUrmv2avHu8YyPt2Cg=="
+  "signature": "76eQ9Lr1oswex2ujNPWSbePzsp8nKKU9bfkEeWAlEkdoDBu6K00wjRCkitC8KMVuGJ0S4XehbFWQhXApg42BDQ=="
 }
